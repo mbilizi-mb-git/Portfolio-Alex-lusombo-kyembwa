@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex AI | Assistant IA</title>
+    <meta name="description" content="Assistant IA personnel - Posez vos questions à l'intelligence artificielle d'Alex">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets\img\logo.png" type="image/x-icon">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/chatbot-page.css">
+    <link rel="stylesheet" href="css/dark.css" id="theme-style">
+</head>
+<body class="chatbot-modern">
+    <!-- Sidebar minimale -->
+    <aside class="chat-sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="back-home">
+                <i class="fas fa-arrow-left"></i>
+                <span>Retour</span>
+            </a>
+            <button class="new-chat" id="new-chat">
+                <i class="fas fa-plus"></i>
+                <span>Nouveau chat</span>
+            </button>
+        </div>
+        
+        <div class="sidebar-info">
+            <div class="ai-avatar">
+                <div class="avatar-pulse">
+                    <i class="fas fa-brain"></i>
+                </div>
+            </div>
+            <h2>Alex AI</h2>
+            <p class="ai-subtitle">Assistant IA Personnel</p>
+            <div class="ai-status">
+                <span class="status-dot"></span>
+                <span>En ligne</span>
+            </div>
+        </div>
+        
+            <button class="sidebar-btn" id="clear-chat">
+                <i class="fas fa-trash"></i>
+                <span>Effacer</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Zone principale de chat -->
+    <main class="chat-main">
+        <!-- En-tête fixe -->
+        <header class="chat-header">
+            <div class="header-left">
+                <h1>Alex AI</h1>
+                <span class="header-badge">Assistant IA</span>
+            </div>
+            <div class="header-actions">
+                <button class="header-btn" id="copy-chat">
+                    <i class="fas fa-copy"></i>
+                </button>
+                <button class="header-btn" id="export-chat">
+                    <i class="fas fa-download"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Zone des messages -->
+        <div class="messages-container" id="messages-container">
+            <!-- Message de bienvenue -->
+            <div class="message ai-message welcome-message">
+                <div class="message-avatar">
+                    <div class="ai-avatar-mini">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                </div>
+                <div class="message-content">
+                    <div class="message-header">
+                        <span class="message-sender">Alex AI</span>
+                        <span class="message-time" id="current-time"></span>
+                    </div>
+                    <div class="message-text">
+                        <p>Bonjour, je suis <strong>Alex AI</strong>, votre assistant personnel. Je peux vous renseigner sur :</p>
+                        <ul>
+                            <li>Le parcours et projets d'Alex Lusombo</li>
+                            <li>Les technologies et compétences</li>
+                            <li>Le projet ChatISP AI</li>
+                            <li>Et bien plus encore</li>
+                        </ul>
+                        <p>Comment puis-je vous aider aujourd'hui ?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Zone de saisie -->
+        <div class="input-container">
+            <div class="input-wrapper">
+                <div class="input-field">
+                    <textarea 
+                        id="chat-input" 
+                        placeholder="Envoyez un message à Alex AI..." 
+                        rows="1"
+                        autocomplete="off"
+                        autofocus
+                    ></textarea>
+                    <div class="input-actions">
+                        <button class="input-action" id="send-message" title="Envoyer">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <button class="input-action" id="voice-input" title="Entrée vocale">
+                            <i class="fas fa-microphone"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="input-footer">
+                    <span class="hint">
+                        <i class="fas fa-info-circle"></i>
+                        Alex AI peut faire des erreurs. Vérifiez les informations importantes. <br> MB  Développeur 😎
+                    </span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="js/chatbot.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+</html>

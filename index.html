@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Lusombo | Portfolio Professionnel</title>
+    <meta name="description" content="Portfolio académique et professionnel d'Alex Lusombo - Étudiant en Informatique de Gestion à ISP/Bukavu">
+    <meta name="keywords" content="Alex Lusombo, portfolio, développeur, étudiant, Informatique de Gestion, ISP Bukavu, ChatISP AI">
+    <meta name="author" content="Alex Lusombo">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets\img\logo.png" type="image/x-icon">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome pour icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark.css" id="theme-style">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Alex<span>Lusombo</span></a>
+                
+                <!-- Menu Desktop -->
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Accueil</a></li>
+                    <li><a href="#about" class="nav-link">À propos</a></li>
+                    <li><a href="#functions" class="nav-link">Mes fonctions</a></li>
+                    <li><a href="#projects" class="nav-link">Projets</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li>
+                        <button class="theme-toggle" aria-label="Basculer le thème">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+                
+                <!-- Menu Mobile Hamburger -->
+                <button class="hamburger" aria-label="Menu mobile">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-content">
+            <button class="close-menu" aria-label="Fermer le menu">
+                <i class="fas fa-times"></i>
+            </button>
+            <ul>
+                <li><a href="#home" class="mobile-nav-link active">Accueil</a></li>
+                <li><a href="#about" class="mobile-nav-link">À propos</a></li>
+                <li><a href="#functions" class="mobile-nav-link">Mes fonctions</a></li>
+                <li><a href="#projects" class="mobile-nav-link">Projets</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+                <li>
+                    <button class="mobile-theme-toggle">
+                        <i class="fas fa-moon"></i> Mode sombre
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+<!-- Section Hero avec animations typewriter -->
+<section id="home" class="hero">
+    <!-- Conteneur pour le fond animé -->
+    <div class="hero-bg">
+        <div class="neon-grid"></div>
+        <canvas id="particles-canvas"></canvas>
+        <div class="neon-glow"></div>
+    </div>
+    
+    <div class="container">
+        <div class="hero-content">
+            <!-- AVATAR AVEC VOTRE IMAGE RÉELLE -->
+            <div class="avatar">
+                <img src="assets\img\alex.jpg" alt="Photo professionnelle d'Alex Lusombo">
+            </div>
+            
+            <!-- Animated Hero Title -->
+            <h1 class="hero-title">
+                <span id="typewriter-title"></span>
+                <span class="cursor">|</span>
+            </h1>
+            
+            <!-- Animated Hero Subtitle -->
+            <p class="hero-subtitle">
+                <span id="typewriter-subtitle"></span>
+                <span class="cursor">|</span>
+            </p>
+            
+            <!-- Animated Hero Description -->
+            <p class="hero-description">
+                <span id="typewriter-description"></span>
+                <span class="cursor">|</span>
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fas fa-envelope"></i> Me contacter
+                </a>
+                <a href="#about" class="btn btn-secondary">
+                    <i class="fas fa-user"></i> En savoir plus
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Sections restantes inchangées -->
+    <!-- Section À propos -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Je suis <strong>Alex Lusombo Kyembwa</strong>, étudiant en <strong>Informatique de Gestion</strong> à l'Institut Supérieur Pédagogique (ISP) de Bukavu. Passionné par la technologie et l'innovation, je me consacre au développement de compétences techniques et de leadership dans le domaine informatique.
+                    </p>
+                    <p>
+                        Mon parcours académique est marqué par mon engagement en tant que <strong>chef de promotion</strong> et <strong>formateur d'anglais</strong> pour mes pairs. Ces responsabilités m'ont permis de développer d'excellentes capacités d'organisation, de communication et de travail en équipe.
+                    </p>
+                    
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <i class="fas fa-user"></i>
+                            <div>
+                                <h3>Identité</h3>
+                                <p>Alex Lusombo Kyembwa</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-birthday-cake"></i>
+                            <div>
+                                <h3>Naissance</h3>
+                                <p>20 juillet 2005 à Bukavu</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-flag"></i>
+                            <div>
+                                <h3>Nationalité</h3>
+                                <p>Congolaise</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h3>Formation</h3>
+                                <p>Étudiant en Informatique de Gestion - ISP/Bukavu</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Mes Fonctions -->
+    <section id="functions" class="functions section">
+        <div class="container">
+            <h2 class="section-title">Mes fonctions & rôles</h2>
+            <div class="functions-grid">
+                <div class="function-card">
+                    <div class="function-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Chef de promotion</h3>
+                    <p>Responsable de la promotion BAC 1 IG (Informatique de Gestion) à l'ISP/Bukavu. Gestion des activités académiques et représentation des étudiants.</p>
+                </div>
+                
+                <div class="function-card">
+                    <div class="function-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Formateur d'anglais</h3>
+                    <p>Enseignement de l'anglais aux étudiants de BAC 1 IG pour renforcer leurs compétences linguistiques et améliorer leur employabilité.</p>
+                </div>
+                
+                <div class="function-card">
+                    <div class="function-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Fondateur de club</h3>
+                    <p>Création et animation d'un club académique visant à promouvoir l'excellence académique et le partage des connaissances en informatique.</p>
+                </div>
+                
+                <div class="function-card">
+                    <div class="function-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Passionné de programmation</h3>
+                    <p>Développement de compétences en programmation informatique avec un intérêt particulier pour les technologies web et l'intelligence artificielle.</p>
+                </div>
+                
+                <div class="function-card">
+                    <div class="function-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Contributeur ChatISP AI</h3>
+                    <p>Collaboration au projet ChatISP AI, une initiative visant à développer une intelligence artificielle adaptée au contexte éducatif local.</p>
+                    <span class="project-badge">En cours</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title">Mes projets</h2>
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div>
+                        <h3>ChatISP AI</h3>
+                        <p class="project-subtitle">Assistant IA pour l'écosystème éducatif</p>
+                    </div>
+                    <span class="status-badge">En développement</span>
+                </div>
+                
+                <div class="project-content">
+                    <p>
+                        ChatISP AI est un projet ambitieux visant à développer un assistant conversationnel intelligent adapté au contexte éducatif congolais. L'objectif est de fournir un outil d'aide à l'apprentissage et de réponse aux questions fréquentes des étudiants.
+                    </p>
+                    <p>
+                        Ce projet est initié par <strong>MBILIZI MB</strong> et je contribue en tant que développeur et testeur. L'IA est conçue pour comprendre et répondre aux questions relatives aux cours, aux programmes académiques et à la vie estudiantine.
+                    </p>
+                    
+                    <div class="project-tech">
+                        <span>Intelligence Artificielle</span>
+                        <span>Développement Web</span>
+                        <span>Interface Conversationnelle</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Section Contact -->
+<section id="contact" class="contact section">
+    <div class="container">
+        <h2 class="section-title">Contactez-moi</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>victorhugo0857207220@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Localisation</h3>
+                        <p>Bukavu, République Démocratique du Congo</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-university"></i>
+                    <div>
+                        <h3>Institution</h3>
+                        <p>ISP/Bukavu - Informatique de Gestion</p>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <h3>Réseaux sociaux</h3>
+                    <div class="social-icons">
+                        <a href="https://facebook.com/alex.lusombo" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/243845436146?text=Bonjour%20Alex%2C%20je%20viens%20de%20voir%20votre%20portfolio%20et%20je%20voudrais%20vous%20contacter." 
+                           class="social-link" 
+                           aria-label="WhatsApp" 
+                           target="_blank" 
+                           rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://twitter.com/" class="social-link" aria-label="Twitter/X" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Bouton WhatsApp supplémentaire -->
+                <div class="whatsapp-contact">
+                    <a href="https://wa.me/243845436146" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i> Me contacter sur WhatsApp
+                    </a>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <!-- FORMULAIRE AVEC FORMSPREE (fonctionne sans PHP) -->
+                <!-- REMPLACEZ {VOTRE_ID_FORMSPREE} par votre vrai ID Formspree -->
+                <form action="https://formspree.io/f/{VOTRE_ID_FORMSPREE}" method="POST" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nom complet *</label>
+                        <input type="text" id="name" name="name" required>
+                        <div class="error-message" id="name-error"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Votre email *</label>
+                        <input type="email" id="email" name="email" required>
+                        <div class="error-message" id="email-error"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <div class="error-message" id="message-error"></div>
+                    </div>
+                    
+                    <!-- Champs cachés Formspree -->
+                    <input type="hidden" name="_subject" value="Nouveau message portfolio - Alex Lusombo">
+                    <input type="hidden" name="_replyto" value="victorhugo0857207220@gmail.com">
+                    <input type="text" name="_gotcha" style="display:none">
+                    
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Envoyer le message
+                        </button>
+                    </div>
+                    
+                    <div id="form-message" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Bouton Chatbot Flottant (redirige vers chatbot.html) -->
+    <a href="chatbot.html" class="chatbot-floating-btn pulse-animation">
+        <i class="fas fa-comments"></i>
+        <span class="chatbot-tooltip">Parler avec Alex AI</span>
+    </a>
+    <!-- Bouton WhatsApp flottant -->
+<a href="https://wa.me/243845436146" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contacter sur WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Alex<span>Lusombo</span></div>
+                <p class="footer-text">Portfolio académique et professionnel</p>
+                
+                <div class="footer-links">
+                    <a href="#home">Accueil</a>
+                    <a href="#about">À propos</a>
+                    <a href="#functions">Fonctions</a>
+                    <a href="#projects">Projets</a>
+                    <a href="#contact">Contact</a>
+                    <a href="chatbot.html">Chatbot AI</a>
+                </div>
+                
+                <p class="footer-copyright">
+                    &copy; 2026 Alex Lusombo Kyembwa. Tous droits réservés. <br> MB - Développeur 😎
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+<script src="js/main.js"></script>
+<script src="js/typewriter.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/form.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/pwa.js"></script>
+</body>
+</html>
